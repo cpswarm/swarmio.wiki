@@ -24,8 +24,6 @@ Cross-platform
  - Uses only C++ standard library primitives and other cross-platform libraries
  - Compatible with [ROS](http://www.ros.org/about-ros)
 
-Architecture
-
 ## Components
 ### Library
 The Library contains the required source code for integrating into your project.
