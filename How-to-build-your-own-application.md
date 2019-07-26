@@ -1,4 +1,5 @@
 To build your own application called `simulator` with CMake, use the following template, which requires, that the dependencies of Communication Library (protobuf and czmq) and the Communication Library are built and can be linked.
+CmakeLists.txt:
 ```
 cmake_minimum_required(VERSION 3.3)
 project(simulator)
