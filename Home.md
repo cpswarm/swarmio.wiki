@@ -89,7 +89,33 @@ The Swarmio-Tool is a management component with the following available commands
  - help: displays this list
  - log: lists the log entries of communication
  - exit: stops the program
+### Security
+The security functionalities are provided by [libsodium](https://github.com/jedisct1/libsodium) (based on NaCl) Libsodium is a popular solution for crypto library used by e.g.: WordPress, Discord, Secrets, Remembear. 
+All cryptographic functions are based on:
+- Edwards-Curve Digital Signature Algorithm (EdDSA)
+- Encryption: XSalsa20 stream cipher
+- Authentication: Poly1305 MAC
 
+The following security dimensions are addressed:
+- Deployment tool is able to securely provision new node members (by generating their keys and signing their certificates)
+- Access control is provided for provisioned nodes by certificate checking, using a pre-shared signing key
+- Authentication is provided by signature checking
+- Non-repudiation is provided by signature and timestamp checking for each packet
+- Confidentiality is provided end-to-end by payload encryption 
+- Integrity checking is provided by using a tag for packet integrity
+- Availability is maintained using each nodes security table, which stores valid authentication credentials.
 
+All the security features are activated by adding a config.json file next to the executable with the following contents (example): 
 
+`{`
+
+	`"privateKey": "cSKuVIqy6iR6bW9F1xLgv/B0e5cqyge/OBLIHd9PS2M=",`
+
+	`"publicKey": "Hh8yd4dIUbeNM90xEhtdmjP12hcQPGepfcIeyEq8zfE=",`
+
+	`"signature": "kgJnRa/7/KrErXZ1lobmV/XVcacE94A1+KwWfxF4zjbroafwrU0PYkEZEC0C5afT6XJDNS/q3TjZun3F6gxXBA==",`
+
+	`"ca": "utGq0AIAV+c3JmwOsS5/h2T6mp331GD8WQhMzcPyzGs="`
+`}`
+In case the security features are activated, the nodes are only able to communicate in a secure way (there is no selective approach to special message types).
 
