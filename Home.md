@@ -106,16 +106,17 @@ The following security dimensions are addressed:
 - Availability is maintained using each nodes security table, which stores valid authentication credentials.
 
 All the security features are activated by adding a config.json file next to the executable with the following contents (example): 
+```
+{
 
-`{`
+	"privateKey": "cSKuVIqy6iR6bW9F1xLgv/B0e5cqyge/OBLIHd9PS2M=",
 
-	`"privateKey": "cSKuVIqy6iR6bW9F1xLgv/B0e5cqyge/OBLIHd9PS2M=",`
+	"publicKey": "Hh8yd4dIUbeNM90xEhtdmjP12hcQPGepfcIeyEq8zfE=",
 
-	`"publicKey": "Hh8yd4dIUbeNM90xEhtdmjP12hcQPGepfcIeyEq8zfE=",`
+	"signature": "kgJnRa/7/KrErXZ1lobmV/XVcacE94A1+KwWfxF4zjbroafwrU0PYkEZEC0C5afT6XJDNS/q3TjZun3F6gxXBA==",
 
-	`"signature": "kgJnRa/7/KrErXZ1lobmV/XVcacE94A1+KwWfxF4zjbroafwrU0PYkEZEC0C5afT6XJDNS/q3TjZun3F6gxXBA==",`
-
-	`"ca": "utGq0AIAV+c3JmwOsS5/h2T6mp331GD8WQhMzcPyzGs="`
-`}`
+	"ca": "utGq0AIAV+c3JmwOsS5/h2T6mp331GD8WQhMzcPyzGs="
+}
+```
 In case the security features are activated, the nodes are only able to communicate in a secure way (there is no selective approach to special message types).
 
