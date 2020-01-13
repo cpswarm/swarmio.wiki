@@ -108,7 +108,7 @@ The following security dimensions are addressed:
 All the security features are activated by adding a config.json file next to the executable with the following contents (example): 
 ```
 {
-	"privateKey": "cSKuVIqy6iR6bW9F1xLgv/B0e5cqyge/OBLIHd9PS2M=",
+	"privateKey": "edKFMPh+t2gmqaFzCuvzYXqZj+5PVSFDnNbdtBagAp8B2ThBor8DvfettHVafxnDZgEgaymv43qmfhl+UBPIpQ==",
 	"publicKey": "Hh8yd4dIUbeNM90xEhtdmjP12hcQPGepfcIeyEq8zfE=",
 	"signature": "kgJnRa/7/KrErXZ1lobmV/XVcacE94A1+KwWfxF4zjbroafwrU0PYkEZEC0C5afT6XJDNS/q3TjZun3F6gxXBA==",
 	"ca": "utGq0AIAV+c3JmwOsS5/h2T6mp331GD8WQhMzcPyzGs="
